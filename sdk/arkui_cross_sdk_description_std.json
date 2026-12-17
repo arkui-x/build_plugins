@@ -1236,6 +1236,15 @@
             ]
         },
         {
+            "install_dir": "arkui-x/plugins/api/lib/advanced/dialogv2/arch_type",
+            "module_label": "//foundation/arkui/ace_engine/adapter/android/build:arkui_advanced_dialogv2",
+            "target_os": [
+                "linux",
+                "windows",
+                "darwin"
+            ]
+        },
+        {
             "install_dir": "arkui-x/plugins/api/lib/advanced/segmentbutton/arch_type",
             "module_label": "//foundation/arkui/ace_engine/adapter/android/build:arkui_advanced_segmentbutton",
             "target_os": [
@@ -4174,6 +4183,13 @@
         {
             "install_dir": "arkui-x/plugins/api/framework/arch_type/libarkui_advanced_dialog.framework",
             "module_label": "//foundation/arkui/ace_engine/adapter/ios/build:libarkui_advanced_dialog",
+            "target_os": [
+                "darwin"
+            ]
+        },
+        {
+            "install_dir": "arkui-x/plugins/api/framework/arch_type/libarkui_advanced_dialogv2.framework",
+            "module_label": "//foundation/arkui/ace_engine/adapter/ios/build:libarkui_advanced_dialogv2",
             "target_os": [
                 "darwin"
             ]
